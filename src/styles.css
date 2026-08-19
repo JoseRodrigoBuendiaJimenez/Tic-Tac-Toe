@@ -1,4 +1,12 @@
+body{
+    margin: 0;
+}
 .contenedor{
+    height: 95vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
     font-family: Arial, sans-serif;
 }
