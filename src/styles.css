@@ -1,0 +1,39 @@
+.contenedor{
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.resultado,
+.titulo-estado{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 15px 0;
+    color: rgb(41, 41, 110);
+}
+.tablero{
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 22px;
+    justify-content: center;
+    margin: 20px auto;
+}
+.casilla{
+    width: 90px;
+    height: 50px;
+    font-size: 2rem;
+    font-weight: bold;
+    background: rgb(67, 67, 163);
+    color: white;
+    border: 1px black solid;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.replay{
+    padding: 10px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background: rgb(67, 67, 163);
+    color: white;
+    border: 1px black solid;
+    border-radius: 10px;
+    cursor: pointer;
+}
