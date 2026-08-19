@@ -3,7 +3,7 @@ import './styles.css';
 
 const App = () => {
     const [tablero, setTablero] = useState(Array(9).fill(null));
-    const [turnoX, setTurnoX] = useState(true); //true = X, flase = O
+    const [turno, setTurno] = useState(true); //true = X, flase = O
 
     const ganador = calcularGanador(tablero);
     const empate = !ganador && tablero.every(celda => celda !== null);
@@ -12,14 +12,14 @@ const App = () => {
         if (ganador || tablero[index]) return; //casilla ocupada o juego terminado
 
         const nuevoTablero = [...tablero];
-        nuevoTablero[index] = turnoX ? 'X' : 'O';
+        nuevoTablero[index] = turno ? 'X' : 'O';
         setTablero(nuevoTablero);
-        setTurnoX(!turnoX);
+        setTurno(!turno);
     };
 
     const reiniciar = () => {
         setTablero(Array(9).fill(null));
-        setTurnoX(true);
+        setTurno(true);
     };
 
     const renderizarCasilla = (index) => (
@@ -35,7 +35,7 @@ const App = () => {
 
     return(
         <div className="contenedor">
-            <div className="titulo-estado">TIC TAC TOE - TURNO DE: {turnoX ? 'X' : 'O'}</div>
+            <div className="titulo-estado">TIC TAC TOE - TURNO DE: {turno ? 'X' : 'O'}</div>
             <div className="tablero">
                 {[0,1,2,3,4,5,6,7,8].map(i => renderizarCasilla(i))}
             </div>
